@@ -1,4 +1,10 @@
 {
+ "Sponsors": [
+  {
+   "h": "The Dream Team",
+   "l": "sponsors"
+  }
+ ],
  "history": [
   {
    "h": "timeline",
@@ -41,6 +47,10 @@
    "l": "news/beginning"
   },
   {
+   "h": "The Plugin Release!",
+   "l": "news/the_plugin_release"
+  },
+  {
    "h": "Stable Release of Alpha 1",
    "l": "news/stablerelease1"
   },
@@ -63,6 +73,10 @@
    "l": "news/youtubeteaser"
   },
   {
+   "h": "The Plugin Release!",
+   "l": "news/the_plugin_release"
+  },
+  {
    "h": "Steam Makehuman 2 Release",
    "l": "news/steam_release"
   }
@@ -75,6 +89,10 @@
   {
    "h": "First Alpha 1 Teaser on Youtube",
    "l": "news/youtubeteaser"
+  },
+  {
+   "h": "The Plugin Release!",
+   "l": "news/the_plugin_release"
   },
   {
    "h": "Stable Release of Alpha 1",
@@ -115,6 +133,10 @@
    "l": "news/youtubeteaser"
   },
   {
+   "h": "The Plugin Release!",
+   "l": "news/the_plugin_release"
+  },
+  {
    "h": "Steam Makehuman 2 Release",
    "l": "news/steam_release"
   }
@@ -123,6 +145,10 @@
   {
    "h": "The Fantasy Release!",
    "l": "news/the_fantasy_release"
+  },
+  {
+   "h": "The Plugin Release!",
+   "l": "news/the_plugin_release"
   }
  ],
  "Pbr": [
@@ -187,6 +213,12 @@
   {
    "h": "Site Creation Begins!",
    "l": "news/beginning"
+  }
+ ],
+ "Plugin": [
+  {
+   "h": "The Plugin Release!",
+   "l": "news/the_plugin_release"
   }
  ],
  "Stable": [
@@ -627,6 +659,240 @@
    "l": "custom-toc/renderingmh2/section-61"
   }
  ],
+ "Base": [
+  {
+   "h": "9.1.4 Code of opengl/buffers.py",
+   "l": "custom-toc/nerds/code_buffers"
+  },
+  {
+   "h": "9.1.11 Code of opengl/skeleton.py",
+   "l": "custom-toc/nerds/code_skeleton"
+  },
+  {
+   "h": "9.3.6 Base JSON file",
+   "l": "custom-toc/nerds/conf_base"
+  },
+  {
+   "h": "9.1.13 Code of opengl/scene.py",
+   "l": "custom-toc/nerds/code_scene"
+  },
+  {
+   "h": "9.1.3 Code of obj3d/object3d.py",
+   "l": "custom-toc/nerds/code_object3d"
+  },
+  {
+   "h": "9.1.12 Code of opengl/light.py",
+   "l": "custom-toc/nerds/code_light"
+  },
+  {
+   "h": "9.1.10 Code of opengl/bone.py",
+   "l": "custom-toc/nerds/code_bone"
+  },
+  {
+   "h": "9.1.5 Code of opengl/material.py",
+   "l": "custom-toc/nerds/code_material"
+  },
+  {
+   "h": "9.1.6 Code of opengl/texture.py",
+   "l": "custom-toc/nerds/code_texture"
+  },
+  {
+   "h": "9.1.9 Code of core/targetcat.py",
+   "l": "custom-toc/nerds/code_targetcat"
+  },
+  {
+   "h": "9.1.2 Code of core/baseobj.py",
+   "l": "custom-toc/nerds/code_baseobj"
+  },
+  {
+   "h": "9.1.8 Code of core/target.py",
+   "l": "custom-toc/nerds/code_target"
+  },
+  {
+   "h": "9.1.1 Code of core/globenv.py",
+   "l": "custom-toc/nerds/code_globenv"
+  },
+  {
+   "h": "9.1.6 Code of opengl/shaders.py",
+   "l": "custom-toc/nerds/code_shaders"
+  },
+  {
+   "h": "Alternative Base/Body mesh",
+   "l": "custom-toc/first_launch/section-27"
+  },
+  {
+   "h": "Human Base Body Mesh",
+   "l": "custom-toc/first_launch/section-24"
+  }
+ ],
+ "Code": [
+  {
+   "h": "9.1.4 Code of opengl/buffers.py",
+   "l": "custom-toc/nerds/code_buffers"
+  },
+  {
+   "h": "9.0 The Filesystem (not only for Nerds!)",
+   "l": "custom-toc/nerds/section-9"
+  },
+  {
+   "h": "9.1.11 Code of opengl/skeleton.py",
+   "l": "custom-toc/nerds/code_skeleton"
+  },
+  {
+   "h": "9.1.13 Code of opengl/scene.py",
+   "l": "custom-toc/nerds/code_scene"
+  },
+  {
+   "h": "9.1.3 Code of obj3d/object3d.py",
+   "l": "custom-toc/nerds/code_object3d"
+  },
+  {
+   "h": "9.1.12 Code of opengl/light.py",
+   "l": "custom-toc/nerds/code_light"
+  },
+  {
+   "h": "9.1.10 Code of opengl/bone.py",
+   "l": "custom-toc/nerds/code_bone"
+  },
+  {
+   "h": "9.2 Fileformat example for Material files (.mhmat)",
+   "l": "custom-toc/nerds/fileform_mhmat"
+  },
+  {
+   "h": "9.1.5 Code of opengl/material.py",
+   "l": "custom-toc/nerds/code_material"
+  },
+  {
+   "h": "9.1.6 Code of opengl/texture.py",
+   "l": "custom-toc/nerds/code_texture"
+  },
+  {
+   "h": "9.1.9 Code of core/targetcat.py",
+   "l": "custom-toc/nerds/code_targetcat"
+  },
+  {
+   "h": "9.1.2 Code of core/baseobj.py",
+   "l": "custom-toc/nerds/code_baseobj"
+  },
+  {
+   "h": "9.1.8 Code of core/target.py",
+   "l": "custom-toc/nerds/code_target"
+  },
+  {
+   "h": "9.1 Code",
+   "l": "custom-toc/nerds/code_files"
+  },
+  {
+   "h": "9.1.1 Code of core/globenv.py",
+   "l": "custom-toc/nerds/code_globenv"
+  },
+  {
+   "h": "9.1.6 Code of opengl/shaders.py",
+   "l": "custom-toc/nerds/code_shaders"
+  }
+ ],
+ "Nerds": [
+  {
+   "h": "9.1.4 Code of opengl/buffers.py",
+   "l": "custom-toc/nerds/code_buffers"
+  },
+  {
+   "h": "9.3 Target Category JSON file",
+   "l": "custom-toc/nerds/conf_targetcat"
+  },
+  {
+   "h": "9.0 The Filesystem (not only for Nerds!)",
+   "l": "custom-toc/nerds/section-9"
+  },
+  {
+   "h": "9.1.11 Code of opengl/skeleton.py",
+   "l": "custom-toc/nerds/code_skeleton"
+  },
+  {
+   "h": "9.3.4 Asset Selection Filter JSON file",
+   "l": "custom-toc/nerds/conf_selectfilter"
+  },
+  {
+   "h": "9.3 JSON Configuration Files",
+   "l": "custom-toc/nerds/conf_files"
+  },
+  {
+   "h": "9.3.6 Base JSON file",
+   "l": "custom-toc/nerds/conf_base"
+  },
+  {
+   "h": "9.1.13 Code of opengl/scene.py",
+   "l": "custom-toc/nerds/code_scene"
+  },
+  {
+   "h": "9.3.5 MakeHuman2 Configuration File",
+   "l": "custom-toc/nerds/conf_makehuman"
+  },
+  {
+   "h": "9.1.3 Code of obj3d/object3d.py",
+   "l": "custom-toc/nerds/code_object3d"
+  },
+  {
+   "h": "9.1.12 Code of opengl/light.py",
+   "l": "custom-toc/nerds/code_light"
+  },
+  {
+   "h": "9.1.10 Code of opengl/bone.py",
+   "l": "custom-toc/nerds/code_bone"
+  },
+  {
+   "h": "9.5 Contributing to the Asset Repository",
+   "l": "custom-toc/nerds/section-95"
+  },
+  {
+   "h": "9.2 Fileformat example for Material files (.mhmat)",
+   "l": "custom-toc/nerds/fileform_mhmat"
+  },
+  {
+   "h": "9.1.5 Code of opengl/material.py",
+   "l": "custom-toc/nerds/code_material"
+  },
+  {
+   "h": "9.1.6 Code of opengl/texture.py",
+   "l": "custom-toc/nerds/code_texture"
+  },
+  {
+   "h": "9.1.9 Code of core/targetcat.py",
+   "l": "custom-toc/nerds/code_targetcat"
+  },
+  {
+   "h": "9.1.2 Code of core/baseobj.py",
+   "l": "custom-toc/nerds/code_baseobj"
+  },
+  {
+   "h": "9.3 Modelling JSON file",
+   "l": "custom-toc/nerds/conf_modelling"
+  },
+  {
+   "h": "9.1.8 Code of core/target.py",
+   "l": "custom-toc/nerds/code_target"
+  },
+  {
+   "h": "9.3.3 Macro JSON file",
+   "l": "custom-toc/nerds/conf_macro"
+  },
+  {
+   "h": "9.1 Code",
+   "l": "custom-toc/nerds/code_files"
+  },
+  {
+   "h": "9.4 Adding to the Tutorials for MH2",
+   "l": "custom-toc/nerds/section-94"
+  },
+  {
+   "h": "9.1.1 Code of core/globenv.py",
+   "l": "custom-toc/nerds/code_globenv"
+  },
+  {
+   "h": "9.1.6 Code of opengl/shaders.py",
+   "l": "custom-toc/nerds/code_shaders"
+  }
+ ],
  "Target": [
   {
    "h": "9.3 Target Category JSON file",
@@ -679,86 +945,14 @@
    "l": "custom-toc/nerds/conf_macro"
   }
  ],
- "Nerds": [
-  {
-   "h": "9.3 Target Category JSON file",
-   "l": "custom-toc/nerds/conf_targetcat"
-  },
-  {
-   "h": "9.0 Strictly For the Nerds!",
-   "l": "custom-toc/nerds/section-9"
-  },
-  {
-   "h": "9.3.4 Asset Selection Filter JSON file",
-   "l": "custom-toc/nerds/conf_selectfilter"
-  },
-  {
-   "h": "9.3 JSON Configuration Files",
-   "l": "custom-toc/nerds/conf_files"
-  },
-  {
-   "h": "9.3.6 Base JSON file",
-   "l": "custom-toc/nerds/conf_base"
-  },
-  {
-   "h": "9.3.5 MakeHuman2 Configuration File",
-   "l": "custom-toc/nerds/conf_makehuman"
-  },
-  {
-   "h": "9.5 Contributing to the Asset Repository",
-   "l": "custom-toc/nerds/section-95"
-  },
-  {
-   "h": "9.2 Fileformat example for Material files (.mhmat)",
-   "l": "custom-toc/nerds/fileform_mhmat"
-  },
-  {
-   "h": "9.3 Modelling JSON file",
-   "l": "custom-toc/nerds/conf_modelling"
-  },
-  {
-   "h": "9.3.3 Macro JSON file",
-   "l": "custom-toc/nerds/conf_macro"
-  },
-  {
-   "h": "9.1 Code",
-   "l": "custom-toc/nerds/code_files"
-  },
-  {
-   "h": "9.4 Adding to the Tutorials for MH2",
-   "l": "custom-toc/nerds/section-94"
-  },
-  {
-   "h": "9.1.1 Code of core/globenv.py",
-   "l": "custom-toc/nerds/code_globenv"
-  }
- ],
  "Plugins": [
   {
-   "h": "9.0 Strictly For the Nerds!",
+   "h": "9.0 The Filesystem (not only for Nerds!)",
    "l": "custom-toc/nerds/section-9"
   },
   {
    "h": "The Rise of Plugins",
    "l": "timeline_pgs/riseofplugins"
-  }
- ],
- "Code": [
-  {
-   "h": "9.0 Strictly For the Nerds!",
-   "l": "custom-toc/nerds/section-9"
-  },
-  {
-   "h": "9.2 Fileformat example for Material files (.mhmat)",
-   "l": "custom-toc/nerds/fileform_mhmat"
-  },
-  {
-   "h": "9.1 Code",
-   "l": "custom-toc/nerds/code_files"
-  },
-  {
-   "h": "9.1.1 Code of core/globenv.py",
-   "l": "custom-toc/nerds/code_globenv"
   }
  ],
  "Asset": [
@@ -769,24 +963,6 @@
   {
    "h": "Download & Install Assets",
    "l": "custom-toc/first_launch/section-22"
-  }
- ],
- "Base": [
-  {
-   "h": "9.3.6 Base JSON file",
-   "l": "custom-toc/nerds/conf_base"
-  },
-  {
-   "h": "9.1.1 Code of core/globenv.py",
-   "l": "custom-toc/nerds/code_globenv"
-  },
-  {
-   "h": "Alternative Base/Body mesh",
-   "l": "custom-toc/first_launch/section-27"
-  },
-  {
-   "h": "Human Base Body Mesh",
-   "l": "custom-toc/first_launch/section-24"
   }
  ],
  "Contribution": [
@@ -1443,6 +1619,10 @@
  ],
  "Blogs": [
   {
+   "h": "Punkducks Plugin release Blog 2026",
+   "l": "blogs/punkduckplugin"
+  },
+  {
    "h": "Elvs Fantasy release Blog 2026",
    "l": "blogs/fantasyblog"
   },
@@ -1459,11 +1639,19 @@
    "l": "blogs/fourth"
   },
   {
+   "h": "Elvs Plugin release Blog 2026",
+   "l": "blogs/pluginblog"
+  },
+  {
    "h": "Elvs Dev Blog #1",
    "l": "blogs/first"
   }
  ],
  "release": [
+  {
+   "h": "Punkducks Plugin release Blog 2026",
+   "l": "blogs/punkduckplugin"
+  },
   {
    "h": "Elvs Fantasy release Blog 2026",
    "l": "blogs/fantasyblog"
@@ -1471,6 +1659,20 @@
   {
    "h": "Elvs Quick Blog May 16 2026",
    "l": "blogs/fourth"
+  },
+  {
+   "h": "Elvs Plugin release Blog 2026",
+   "l": "blogs/pluginblog"
+  }
+ ],
+ "plugin": [
+  {
+   "h": "Punkducks Plugin release Blog 2026",
+   "l": "blogs/punkduckplugin"
+  },
+  {
+   "h": "Elvs Plugin release Blog 2026",
+   "l": "blogs/pluginblog"
   }
  ],
  "fantasy": [

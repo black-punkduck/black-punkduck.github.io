@@ -83,18 +83,71 @@
   <div class="page-body">
     <p>Frequently asked and answered questions.</p>
 <p><strong>Q: Where do I find downloads?</strong></p>
-<p>A: All of the most currently available downloads for MH2 and its requirements can be found here:<br>
-<a href="/resources/third/">MH2_Downloads</a></p>
+<ul>
+<li>All of the most currently available downloads for MH2 and its requirements can be found here:
+<a href="/resources/third/">MH2_Downloads</a></li>
+</ul>
 <p><strong>Q: How Do I report bugs I find?</strong></p>
-<p>A: Report your bugs either on the MH2 Discord Forums Here:<br>
-<a href="https://discord.com/channels/1439735044125233295/1439792096570638356">Community Discord Bug Forum</a><br>
-Or on Github Here (current release):<br>
-<a href="https://github.com/Makehuman-2/Official_MH2-Plugin-Release/issues">Github Error Reporting</a><br>
-Please note you need a discord account and a valid makehuman 2 Discord Join link if you are not<br>
-an existing forum member!<br>
+<ul>
+<li>
+<p>Report your bugs either on the MH2 Discord Forums Here:<br>
+<a href="https://discord.com/channels/1439735044125233295/1439792096570638356">Community Discord Bug Forum</a></p>
+</li>
+<li>
+<p>Or on Github Here (current release):<br>
+<a href="https://github.com/Makehuman-2/Official_MH2-Plugin-Release/issues">Github Error Reporting</a></p>
+</li>
+<li>
+<p>Please note you need a discord account and a valid makehuman 2 Discord Join link if you are not an existing forum member!<br>
 <a href="https://discord.gg/gMj7FSprt4">Join us on Discord Here</a></p>
+</li>
+</ul>
+<hr>
+<p><strong>Q: Where are the assets placed in filesystem? What is system-data and user-data?</strong></p>
+<ul>
+<li>
+<p>Makehuman II comes with two different data sections, one is a folder called data and is directly part of the software, this we call system-data. Here the basemeshes, standard assets and morphs
+are placed. The other one is the folder you add in the beginning, we call that user-data. Here downloaded assets will be placed.</p>
+</li>
+<li>
+<p>It is possible to use the user-data for own basemeshes. An example is the legacy-version, where a download of the fantasy-mesh is then placed in user-data.</p>
+</li>
+<li>
+<p>When Userdata and Systemdata contain the same filenames, userdata is taken. This e.g. allows a different base.mhm.</p>
+</li>
+<li>
+<p>And more detailed view you may find here: <a href="/custom-toc/nerds/section-9/">Filesystem</a></p>
+</li>
+</ul>
+<hr>
+<p><strong>Q: Dealing with file permissions (Errno 13, cannot write files?)</strong></p>
+<ul>
+<li>
+<p>There are two possibilities to get into trouble with file permissions:</p>
+</li>
+<li>
+<p>When a Windows installation was done with NSIS in multiuser mode. In this case the system folders like system-data  are usually not writeable for each single user. Each single user would have his/her own user-data.
+When something needs to be written (target compressor or binary files) in system-data the program may stop. We tried to avoid that, because we then only deliver mhbin files and compressed targets. If an ASCII file is newer
+the binary file will be created.</p>
+<ul>
+<li>
+<p>To fix that: the easiest way is to install it in single user mode. That is usually sufficient for most purposes.</p>
+</li>
+<li>
+<p>If you really need a multiuser version and already got into trouble, start makehuman2 as administrator and use option -A.
+This offers you a menu where you can compress system targets and create binaries. When you do that the binary files are newer than the ASCII ones and user now can use the new binary assets.</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Linux: Debian installs your version also in a system folder (remember: you need a sudo to install it). If you have the same problem as windows multiuser you can do exactly the same, start it one time with root permission and option -A and create targets and binaries in system folder.</p>
+</li>
+</ul>
+<hr>
 <p><strong>Q: How Do I share my assets with the community?</strong></p>
-<p>A:TBD/TBA!</p>
+<ul>
+<li>TBD/TBA!</li>
+</ul>
   </div>
 <style>
   #footer-links-container:hover span {
