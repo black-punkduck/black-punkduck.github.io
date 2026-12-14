@@ -327,8 +327,8 @@
    "l": "custom-toc/advanced_usage/section-76"
   },
   {
-   "h": "7.4 Make Clothes 2(MC2) & MH2",
-   "l": "custom-toc/advanced_usage/section-74"
+   "h": "7.4 Make Apparel",
+   "l": "custom-toc/advanced_usage/makeapparel"
   },
   {
    "h": "7.7 Gimp",
@@ -343,6 +343,14 @@
    "l": "custom-toc/advanced_usage/section-7"
   },
   {
+   "h": "7.4.3 Make Apparel Create Heels",
+   "l": "custom-toc/advanced_usage/makeapparel-createheels"
+  },
+  {
+   "h": "7.4.4 Make Apparel Vertex-Groups",
+   "l": "custom-toc/advanced_usage/makeapparel-vertexgroups"
+  },
+  {
    "h": "7.8 Blender",
    "l": "custom-toc/advanced_usage/section-78"
   },
@@ -351,8 +359,16 @@
    "l": "custom-toc/advanced_usage/section-73"
   },
   {
+   "h": "7.4.1 Make Apparel Delete-Groups",
+   "l": "custom-toc/advanced_usage/makeapparel-deletegroup"
+  },
+  {
    "h": "7.9 Custom Cubemap/Skyrooms MH2",
    "l": "custom-toc/advanced_usage/section-79"
+  },
+  {
+   "h": "7.4.2 Make Apparel Material Editor",
+   "l": "custom-toc/advanced_usage/makeapparel-material"
   }
  ],
  "MH1": [
@@ -375,8 +391,8 @@
    "l": "custom-toc/advanced_usage/section-76"
   },
   {
-   "h": "7.4 Make Clothes 2(MC2) & MH2",
-   "l": "custom-toc/advanced_usage/section-74"
+   "h": "7.4 Make Apparel",
+   "l": "custom-toc/advanced_usage/makeapparel"
   },
   {
    "h": "7.7 Gimp",
@@ -391,6 +407,14 @@
    "l": "custom-toc/advanced_usage/section-7"
   },
   {
+   "h": "7.4.3 Make Apparel Create Heels",
+   "l": "custom-toc/advanced_usage/makeapparel-createheels"
+  },
+  {
+   "h": "7.4.4 Make Apparel Vertex-Groups",
+   "l": "custom-toc/advanced_usage/makeapparel-vertexgroups"
+  },
+  {
    "h": "7.8 Blender",
    "l": "custom-toc/advanced_usage/section-78"
   },
@@ -399,8 +423,16 @@
    "l": "custom-toc/advanced_usage/section-73"
   },
   {
+   "h": "7.4.1 Make Apparel Delete-Groups",
+   "l": "custom-toc/advanced_usage/makeapparel-deletegroup"
+  },
+  {
    "h": "7.9 Custom Cubemap/Skyrooms MH2",
    "l": "custom-toc/advanced_usage/section-79"
+  },
+  {
+   "h": "7.4.2 Make Apparel Material Editor",
+   "l": "custom-toc/advanced_usage/makeapparel-material"
   }
  ],
  "Game Ready": [
@@ -427,8 +459,8 @@
    "l": "custom-toc/advanced_usage/section-76"
   },
   {
-   "h": "7.4 Make Clothes 2(MC2) & MH2",
-   "l": "custom-toc/advanced_usage/section-74"
+   "h": "7.4 Make Apparel",
+   "l": "custom-toc/advanced_usage/makeapparel"
   },
   {
    "h": "7.7 Gimp",
@@ -443,6 +475,14 @@
    "l": "custom-toc/advanced_usage/section-7"
   },
   {
+   "h": "7.4.3 Make Apparel Create Heels",
+   "l": "custom-toc/advanced_usage/makeapparel-createheels"
+  },
+  {
+   "h": "7.4.4 Make Apparel Vertex-Groups",
+   "l": "custom-toc/advanced_usage/makeapparel-vertexgroups"
+  },
+  {
    "h": "7.8 Blender",
    "l": "custom-toc/advanced_usage/section-78"
   },
@@ -451,8 +491,16 @@
    "l": "custom-toc/advanced_usage/section-73"
   },
   {
+   "h": "7.4.1 Make Apparel Delete-Groups",
+   "l": "custom-toc/advanced_usage/makeapparel-deletegroup"
+  },
+  {
    "h": "7.9 Custom Cubemap/Skyrooms MH2",
    "l": "custom-toc/advanced_usage/section-79"
+  },
+  {
+   "h": "7.4.2 Make Apparel Material Editor",
+   "l": "custom-toc/advanced_usage/makeapparel-material"
   }
  ],
  "Gimp": [
